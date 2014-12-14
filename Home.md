@@ -1,12 +1,12 @@
 #Eliminating Duplicate Code
 
 
-# Tools #
 
-[AtomiQ](resources/AtomiQ.md)
+## Tools ##
+[AtomiQ](/tools/AtomiQ.md)
 
-[Code Clone Detection](resources/Code Clone Detection.md)
+[Code Clone Detection](/tools/Code Clone Detection.md)
 
-[ReSharper dupFinder](resources/ReSharper dupFinder.md)
+[ReSharper dupFinder](/tools/ReSharper dupFinder.md)
 
-[Other](resources/Other Tools.md)
+[Other](/tools/Other Tools.md)
