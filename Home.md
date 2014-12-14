@@ -1,9 +1,8 @@
 #Eliminating Duplicate Code
 
 
-
 ## Tools ##
-[AtomiQ](/tools/AtomiQ.md)
+[[AtomiQ|AtomiQ]]
 
 [Code Clone Detection](/tools/Code Clone Detection.md)
 
