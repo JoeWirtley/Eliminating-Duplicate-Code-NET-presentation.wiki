@@ -1,3 +1,5 @@
+#Eliminating Duplicate Code in .NET
+
 ## Tools ##
 [[AtomiQ|AtomiQ]]
 
