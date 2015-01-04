@@ -2,7 +2,7 @@
 
 The following image is an example of the wheel view from AtomiQ:
 
-[[/tools/images/AtomiQ Wheel.png]]
+[[/tools/images/AtomiQ%20Wheel.png]]
 
 This displays duplicate code as connections between two files (or the same file).  The width of the connection is proportional to the number of duplicated lines of code.  You can click on any individual line to see more details about the duplication, including looking at ths files themselves.
 
