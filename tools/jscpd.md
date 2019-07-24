@@ -1,0 +1,1 @@
+[jscpd](https://github.com/kucherenko/jscpd) is a copy/paste detector for programming source code.  It is an [npm package](https://www.npmjs.com/package/jscpd?activeTab=dependencies) that provides a command line to detect duplicate source.  It supports 150+ different [formats](https://github.com/kucherenko/jscpd/blob/master/docs/supported_formats.md) of source code and markup.  
